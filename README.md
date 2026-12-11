@@ -1,8 +1,10 @@
 # Davi Emanuel Espindola Oliveira (DEEO)
 
 ## Sobre
-#### Foco em aplicações desktop, web e mobile. Trabalho com React, C e Java.
-#### (Estudando) atualmente C e Java.
+
+Foco em aplicações desktop, web e mobile. Trabalho com React, C e Java.
+
+Atualmente estudando C e Java.
 
 ## Habilidades
 
@@ -10,9 +12,10 @@
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-## Projetos em destaque:
+## Projetos em destaque
 
-### Portfólio simples:
+### Portfólio pessoal
 
-#### Portfólio em formato de site construído do zero usando React, Vite e TypeScript. 
-- Acesse: [Portfólio de DEEO](https://github.com/br-deeo/Site-Portfolio)
+Site de portfólio construído do zero com React, Vite e TypeScript.
+
+- Repositório: [Portfólio de DEEO](https://github.com/br-deeo/Site-Portfolio)
