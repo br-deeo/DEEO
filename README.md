@@ -11,8 +11,8 @@ Foco em aplicações desktop, web e mobile. Atualmente estudando React e C.
 
 ## Projetos em destaque
 
-### FeeDex
+### Portfólio-web
 
-Um simples feed online construído do zero usando React, Vite e TypeScript. 
+Portfólio em formato de site construído do zero usando React, Vite e TypeScript. 
 
-- Acesse em: https://github.com/D-E-E-O/DEEO
+- Acesse em: [Site/Portfólio](https://github.com/br-deeo/Site-Portfolio)
