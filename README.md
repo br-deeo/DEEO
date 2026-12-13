@@ -2,7 +2,7 @@
 
 ## Sobre
 
-Foco em aplicações desktop, web e mobile. Trabalho com React, C e Java.
+Foco em aplicações desktop, web e mobile. Trabalho com React (Vite e TypeScript), C e Java.
 
 Atualmente aprofundando meus estudos em C e Java.
 
